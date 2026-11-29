@@ -10,3 +10,4 @@ applying) in this project. Each note is self-contained.
 - [Data lineage](data-lineage.md) — knowing where each dataset comes from and what it feeds
 - [Table grain](table-grain.md) — declare what one row means before writing any SQL
 - [Null handling](null-handling.md) — the traps of missing values in SQL
+- [Docker troubleshooting](docker-troubleshooting.md) — fixes for common local environment issues
