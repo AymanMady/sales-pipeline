@@ -11,3 +11,4 @@ applying) in this project. Each note is self-contained.
 - [Table grain](table-grain.md) — declare what one row means before writing any SQL
 - [Null handling](null-handling.md) — the traps of missing values in SQL
 - [Docker troubleshooting](docker-troubleshooting.md) — fixes for common local environment issues
+- [Schema evolution](schema-evolution.md) — handling column changes without breaking pipelines
