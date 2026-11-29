@@ -12,3 +12,4 @@ applying) in this project. Each note is self-contained.
 - [Null handling](null-handling.md) — the traps of missing values in SQL
 - [Docker troubleshooting](docker-troubleshooting.md) — fixes for common local environment issues
 - [Schema evolution](schema-evolution.md) — handling column changes without breaking pipelines
+- [Data contracts](data-contracts.md) — agreeing on schema and semantics with producers
