@@ -18,3 +18,4 @@ applying) in this project. Each note is self-contained.
 - [dbt tests](dbt-tests.md) — generic, singular and unit tests and where to put them
 - [Secrets management](secrets-management.md) — keeping credentials out of the repository
 - [Incremental loading](incremental-loading.md) — high-water marks and their pitfalls
+- [Star schema vs one big table](star-schema-vs-obt.md) — choosing a model for analytics
