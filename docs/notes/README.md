@@ -14,3 +14,4 @@ applying) in this project. Each note is self-contained.
 - [Schema evolution](schema-evolution.md) — handling column changes without breaking pipelines
 - [Data contracts](data-contracts.md) — agreeing on schema and semantics with producers
 - [Data retention](data-retention.md) — how long each layer keeps data
+- [Retries and backoff](retries-and-backoff.md) — recovering from transient failures
