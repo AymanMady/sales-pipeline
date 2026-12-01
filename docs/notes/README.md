@@ -20,3 +20,4 @@ applying) in this project. Each note is self-contained.
 - [Incremental loading](incremental-loading.md) — high-water marks and their pitfalls
 - [Star schema vs one big table](star-schema-vs-obt.md) — choosing a model for analytics
 - [Kafka partition keys](kafka-partition-keys.md) — choosing the message key decides ordering and load balance
+- [Incident runbook](incident-runbook.md) — steps to follow when the pipeline fails
