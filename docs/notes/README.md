@@ -21,3 +21,4 @@ applying) in this project. Each note is self-contained.
 - [Star schema vs one big table](star-schema-vs-obt.md) — choosing a model for analytics
 - [Kafka partition keys](kafka-partition-keys.md) — choosing the message key decides ordering and load balance
 - [Incident runbook](incident-runbook.md) — steps to follow when the pipeline fails
+- [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
