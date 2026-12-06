@@ -24,3 +24,4 @@ applying) in this project. Each note is self-contained.
 - [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
 - [Spark shuffles and data skew](spark-shuffle-and-skew.md) — why wide transformations are expensive and how to fix skew
 - [Consumer lag](consumer-lag.md) — the main health signal of a streaming consumer
+- [Pipeline observability](pipeline-observability.md) — metrics worth tracking for every job
