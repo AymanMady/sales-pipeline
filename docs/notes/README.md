@@ -22,3 +22,4 @@ applying) in this project. Each note is self-contained.
 - [Kafka partition keys](kafka-partition-keys.md) — choosing the message key decides ordering and load balance
 - [Incident runbook](incident-runbook.md) — steps to follow when the pipeline fails
 - [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
+- [Spark shuffles and data skew](spark-shuffle-and-skew.md) — why wide transformations are expensive and how to fix skew
