@@ -23,3 +23,4 @@ applying) in this project. Each note is self-contained.
 - [Incident runbook](incident-runbook.md) — steps to follow when the pipeline fails
 - [Pinning dependencies](pinning-dependencies.md) — reproducible environments for pipelines
 - [Spark shuffles and data skew](spark-shuffle-and-skew.md) — why wide transformations are expensive and how to fix skew
+- [Consumer lag](consumer-lag.md) — the main health signal of a streaming consumer
